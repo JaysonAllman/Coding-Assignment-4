@@ -1,0 +1,129 @@
+{
+  "id": "nba-stats-2023",
+  "title": "The Game Day's Controversial NBA Player Rankings",
+  "summary": "The Game Day published a statistical ranking of the top 10 NBA players of all time, sparking debate due to surprising placements and omissions.",
+  "source_url": "https://www.thegameday.com",
+  "extracted_at": "2023-10-10T12:00:00Z",
+  "rankings": [
+    {
+      "rank": 1,
+      "player": "Kevin Durant",
+      "summary": "Ranked as the greatest NBA player of all time according to The Game Day's statistical system, though this is widely disputed.",
+      "stats": {
+        "Points Per Game": 27.3,
+        "Rebounds Per Game": 7.0,
+        "Assists Per Game": 4.4,
+        "Win Shares": 170.2,
+        "Player Efficiency Rating": 25.0
+      }
+    },
+    {
+      "rank": 2,
+      "player": "Nikola Joki\u0107",
+      "summary": "A dominant modern player and statistical leader in Player Efficiency Rating, but considered too early in his career to be ranked this high.",
+      "stats": {
+        "Points Per Game": 20.9,
+        "Rebounds Per Game": 10.7,
+        "Assists Per Game": 6.9,
+        "Win Shares": 111.6,
+        "Player Efficiency Rating": 28.1
+      }
+    },
+    {
+      "rank": 3,
+      "player": "Larry Bird",
+      "summary": "A legendary player with three NBA championships and consistent high-level performance, his ranking feels justified.",
+      "stats": {
+        "Points Per Game": 24.3,
+        "Rebounds Per Game": 10.0,
+        "Assists Per Game": 6.3,
+        "Win Shares": 145.8,
+        "Player Efficiency Rating": 23.5
+      }
+    },
+    {
+      "rank": 4,
+      "player": "Kawhi Leonard",
+      "summary": "A two-time NBA champion and Finals MVP, but not widely considered among the top five players of all time.",
+      "stats": {
+        "Points Per Game": 20.0,
+        "Rebounds Per Game": 6.4,
+        "Assists Per Game": 3.0,
+        "Win Shares": 99.3,
+        "Player Efficiency Rating": 23.4
+      }
+    },
+    {
+      "rank": 5,
+      "player": "Karl-Anthony Towns",
+      "summary": "An impressive player with strong stats, but his placement in the top five is seen as a significant overreach.",
+      "stats": {
+        "Points Per Game": 22.9,
+        "Rebounds Per Game": 10.8,
+        "Assists Per Game": 3.2,
+        "Win Shares": 75.0,
+        "Player Efficiency Rating": 23.8
+      }
+    },
+    {
+      "rank": 6,
+      "player": "LeBron James",
+      "summary": "Widely regarded as one of the greatest players of all time, his ranking outside the top five is highly controversial.",
+      "stats": {
+        "Points Per Game": 27.1,
+        "Rebounds Per Game": 7.5,
+        "Assists Per Game": 7.4,
+        "Win Shares": 263.7,
+        "Player Efficiency Rating": 27.1
+      }
+    },
+    {
+      "rank": 7,
+      "player": "Jayson Tatum",
+      "summary": "A young star with a bright future, but his inclusion in the top ten is premature given his relatively short career.",
+      "stats": {
+        "Points Per Game": 23.1,
+        "Rebounds Per Game": 7.2,
+        "Assists Per Game": 3.5,
+        "Win Shares": 55.9,
+        "Player Efficiency Rating": 20.1
+      }
+    },
+    {
+      "rank": 8,
+      "player": "Magic Johnson",
+      "summary": "A five-time NBA champion and all-time leader in assists per game, his placement at eighth feels slightly low.",
+      "stats": {
+        "Points Per Game": 19.5,
+        "Rebounds Per Game": 7.2,
+        "Assists Per Game": 11.2,
+        "Win Shares": 155.8,
+        "Player Efficiency Rating": 24.1
+      }
+    },
+    {
+      "rank": 9,
+      "player": "Dirk Nowitzki",
+      "summary": "A consistent and steady player, often regarded as the greatest European in NBA history, his ranking at ninth is reasonable.",
+      "stats": {
+        "Points Per Game": 20.7,
+        "Rebounds Per Game": 7.5,
+        "Assists Per Game": 2.4,
+        "Win Shares": 206.3,
+        "Player Efficiency Rating": 22.4
+      }
+    },
+    {
+      "rank": 10,
+      "player": "Michael Jordan",
+      "summary": "Widely considered the greatest player of all time, his placement at tenth undermines the credibility of the ranking system.",
+      "stats": {
+        "Points Per Game": 30.1,
+        "Rebounds Per Game": 6.2,
+        "Assists Per Game": 5.3,
+        "Win Shares": 214.0,
+        "Player Efficiency Rating": 27.9
+      }
+    }
+  ]
+}
